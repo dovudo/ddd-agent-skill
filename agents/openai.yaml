@@ -1,0 +1,4 @@
+interface:
+  display_name: "DDD Workflow"
+  short_description: "Domain-driven design guidance for complex domains"
+  default_prompt: "Use $ddd-workflow to structure this feature with bounded contexts, aggregates, and pragmatic DDD rules."
