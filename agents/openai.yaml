@@ -1,4 +1,4 @@
 interface:
-  display_name: "DDD Workflow"
-  short_description: "Domain-driven design guidance for complex domains"
-  default_prompt: "Use $ddd-workflow to structure this feature with bounded contexts, aggregates, and pragmatic DDD rules."
+  display_name: "DDD Agent Skill"
+  short_description: "Pragmatic DDD guidance for AI coding agents working in complex domains"
+  default_prompt: "Use $ddd-workflow to structure this feature with bounded contexts, aggregate invariants, and pragmatic DDD rules for agents."

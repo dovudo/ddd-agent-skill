@@ -171,3 +171,33 @@ For substantial DDD tasks, produce:
 - Framework-first naming inside the domain
 - Shared "common" model across contexts with different meanings
 - Declaring DDD while keeping all logic in controllers, handlers, or services
+
+## Agentic Coding Implications
+
+These heuristics become more important when an AI coding agent is doing the work:
+
+- Short, explicit architecture context beats generic "think architecturally" instructions.
+- Agents perform better when the domain brief is written before coding starts.
+- One bounded context per change is safer than free-form edits across the whole repo.
+- Contracts between contexts should be stated explicitly before code changes cross them.
+- Too much always-on instruction text reduces compliance and increases noise.
+
+In practice, this means the skill should bias toward:
+- a short glossary
+- a small context map
+- explicit invariants
+- narrow implementation scope
+- review for cross-context leakage
+
+## Public Discussion Signals
+
+The public signal for "DDD for agents" is still thin, but adjacent agentic coding discussion is useful:
+
+- Teams report better outcomes when architecture, coding, and debugging are treated as separate stages.
+- Long-running agent projects benefit from pairing tests with architecture context and expected behavior.
+- Lightweight architecture artifacts such as `AGENTS.md`, dependency maps, and ownership notes are often enough to produce most of the value.
+- Overloaded global instruction files can hurt more than help because they bloat every agent context window.
+
+Those patterns support a pragmatic conclusion:
+
+For AI agents, DDD is most valuable as a way to make boundaries and language explicit, not as a mandate to maximize pattern usage.
