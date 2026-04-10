@@ -80,6 +80,12 @@ Ask the agent to use the skill explicitly:
 Use $ddd-workflow for this feature.
 ```
 
+For high-discipline work, use the stricter companion skill:
+
+```text
+Use $ddd-workflow-strict for this feature.
+```
+
 Typical good fits:
 - order lifecycles and payment policies
 - subscription state machines
@@ -101,6 +107,11 @@ For high-risk work, pair this skill with [`$judge-workflow`](/Users/dov/.codex/s
 ## Repository Layout
 
 - [`SKILL.md`](./SKILL.md): the skill itself
+- [`strict-skill/SKILL.md`](./strict-skill/SKILL.md): stricter companion workflow
+- [`templates/domain-brief.md`](./templates/domain-brief.md): pre-implementation domain brief
+- [`templates/context-map.md`](./templates/context-map.md): bounded context map template
+- [`templates/aggregate-review.md`](./templates/aggregate-review.md): aggregate and invariant review
+- [`examples/`](./examples): practical usage examples
 - [`references/ddd-best-practices.md`](./references/ddd-best-practices.md): DDD heuristics and references
 - [`agents/openai.yaml`](./agents/openai.yaml): UI metadata for compatible clients
 

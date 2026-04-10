@@ -1,0 +1,4 @@
+interface:
+  display_name: "DDD Agent Skill Strict"
+  short_description: "Strict DDD workflow for AI coding agents in high-risk domains"
+  default_prompt: "Use $ddd-workflow-strict and require a written domain brief, context map, and invariant review before coding."
